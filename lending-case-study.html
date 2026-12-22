@@ -342,6 +342,71 @@
         }
       }
     </style>
+    <style>
+      .case-doc-lending-impact__groups {
+        display: grid;
+        grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+        gap: 2.5rem clamp(0.9rem, 1.5vw, 1.1rem);
+        margin-top: 2rem;
+      }
+
+      .case-doc-lending-impact__group {
+        display: grid;
+        grid-template-rows: auto 1fr;
+        gap: 1.1rem;
+      }
+
+      .case-doc-lending-impact__intro h3 {
+        margin: 0 0 0.45rem;
+        font-family: "Space Grotesk", sans-serif;
+        font-size: 1.1rem;
+        font-weight: 700;
+        line-height: 1.3;
+        letter-spacing: -0.01em;
+      }
+
+      .case-doc-lending-impact__intro p {
+        margin: 0;
+        max-width: 58ch;
+        color: rgba(18, 18, 21, 0.64);
+        font-size: 0.92rem;
+        line-height: 1.5;
+      }
+
+      .case-doc-lending-impact__cards {
+        display: grid;
+        gap: clamp(0.9rem, 1.5vw, 1.1rem);
+      }
+
+      .case-doc-lending-impact__group--wide .case-doc-lending-impact__cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .case-doc-lending-impact__cards .case-doc-lending-impact__card {
+        min-height: 11.5rem;
+      }
+
+      .case-doc-lending-impact__cards .case-doc-lending-impact__card p {
+        max-width: 36ch;
+        font-size: 0.88rem;
+      }
+
+      @media (max-width: 900px) {
+        .case-doc-lending-impact__groups {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      @media (max-width: 560px) {
+        .case-doc-lending-impact__group--wide .case-doc-lending-impact__cards {
+          grid-template-columns: 1fr;
+        }
+
+        .case-doc-lending-impact__cards .case-doc-lending-impact__card {
+          min-height: 0;
+        }
+      }
+    </style>
   </head>
   <body class="case-page case-doc-page case-doc-page--lending">
     <header class="site-header case-page__header" id="top">
@@ -1347,42 +1412,48 @@
             <h2>What changed after the redesign</h2>
           </div>
 
-          <div class="case-doc-lending-impact__grid">
-            <article class="case-doc-lending-impact__card">
-              <div class="case-doc-lending-impact__stat">
-                <span class="case-doc-lending-impact__trend case-doc-lending-impact__trend--up" aria-hidden="true">↗</span>
-                <span class="case-doc-lending-impact__metric">+9%</span>
+          <div class="case-doc-lending-impact__groups">
+            <div class="case-doc-lending-impact__group case-doc-lending-impact__group--wide">
+              <div class="case-doc-lending-impact__intro">
+                <h3>Salary Top-Up (STU) &ndash; V2 Revamp</h3>
+                <p>Redesigned the lending journey to reduce drop-offs, simplify financial information, and help users decide with confidence.</p>
               </div>
-              <h3>Conversion</h3>
-              <p>More users completed the journey end-to-end.</p>
-            </article>
+              <div class="case-doc-lending-impact__cards">
+                <article class="case-doc-lending-impact__card">
+                  <div class="case-doc-lending-impact__stat">
+                    <span class="case-doc-lending-impact__trend case-doc-lending-impact__trend--up" aria-hidden="true">↗</span>
+                    <span class="case-doc-lending-impact__metric">+25%</span>
+                  </div>
+                  <h3>Start-to-summary conversion</h3>
+                  <p>Up from 41.7% to 52.3%. Far more users moved past the early decisions and reached the summary screen.</p>
+                </article>
+                <article class="case-doc-lending-impact__card">
+                  <div class="case-doc-lending-impact__stat">
+                    <span class="case-doc-lending-impact__trend case-doc-lending-impact__trend--up" aria-hidden="true">↗</span>
+                    <span class="case-doc-lending-impact__metric">+10%</span>
+                  </div>
+                  <h3>Start-to-disbursal conversion</h3>
+                  <p>Up from 26.9% to 29.6%. The gains carried through the full journey, all the way to money in the account.</p>
+                </article>
+              </div>
+            </div>
 
-            <article class="case-doc-lending-impact__card">
-              <div class="case-doc-lending-impact__stat">
-                <span class="case-doc-lending-impact__trend case-doc-lending-impact__trend--down" aria-hidden="true">↘</span>
-                <span class="case-doc-lending-impact__metric">−20%</span>
+            <div class="case-doc-lending-impact__group">
+              <div class="case-doc-lending-impact__intro">
+                <h3>Earned Wage Access (EWA) &ndash; V2 Revamp</h3>
+                <p>Redesigned salary withdrawal to be simpler and clearer, with less friction at key stages.</p>
               </div>
-              <h3>Support queries</h3>
-              <p>Clearer in-flow information reduced dependency on support.</p>
-            </article>
-
-            <article class="case-doc-lending-impact__card">
-              <div class="case-doc-lending-impact__stat">
-                <span class="case-doc-lending-impact__trend case-doc-lending-impact__trend--up" aria-hidden="true">↗</span>
-                <span class="case-doc-lending-impact__metric">Key step uplift</span>
+              <div class="case-doc-lending-impact__cards">
+                <article class="case-doc-lending-impact__card">
+                  <div class="case-doc-lending-impact__stat">
+                    <span class="case-doc-lending-impact__trend case-doc-lending-impact__trend--up" aria-hidden="true">↗</span>
+                    <span class="case-doc-lending-impact__metric">+4%</span>
+                  </div>
+                  <h3>Conversion, V2 vs V1</h3>
+                  <p>A simpler, clearer withdrawal flow turned more intent into completed withdrawals.</p>
+                </article>
               </div>
-              <h3>Smoother progression</h3>
-              <p>Less drop-offs at EMI selection and autopay.</p>
-            </article>
-
-            <article class="case-doc-lending-impact__card">
-              <div class="case-doc-lending-impact__stat">
-                <span class="case-doc-lending-impact__trend case-doc-lending-impact__trend--up" aria-hidden="true">↗</span>
-                <span class="case-doc-lending-impact__metric">Confidence up</span>
-              </div>
-              <h3>User confidence</h3>
-              <p>Fewer doubts around charges, disbursal amount, and repayments.</p>
-            </article>
+            </div>
           </div>
         </div>
       </section>
